@@ -1,0 +1,10 @@
+.git
+.scratch
+.vscode
+Tugas Akhir
+Proposal
+tests
+__pycache__
+*.py[cod]
+.env
+.venv

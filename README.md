@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PID-C-XX - Storage, Warehouse, dan Integrasi
 
 Implementasi bagian C untuk Varian B: Jaringan Kampus.
@@ -165,3 +166,7 @@ Untuk menghapus seluruh data demonstrasi:
 ```bash
 docker compose down -v
 ```
+=======
+# campus-network-telemetry-data-pipeline
+An end-to-end real-time campus network telemetry data pipeline built with Python, MQTT, Kafka, Spark Structured Streaming, Airflow, and Docker.
+>>>>>>> 500b77783ead71e65f48a9f1299b1e99cd981da4
